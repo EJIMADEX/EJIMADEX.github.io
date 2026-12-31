@@ -1,4 +1,4 @@
-# 🟠 EJIMADEX
+# 🟪 EJIMADEX
 
 ### Ports, Homebrews & Community Projects
 
@@ -48,6 +48,6 @@ Caso seja responsável por algum conteúdo e tenha alguma solicitação relacion
 
 *Preservando projetos. Valorizando a comunidade.*
 
-🟠 Projeto independente • Sem fins lucrativos
+🟪 Projeto independente • Sem fins lucrativos
 
 </div>
